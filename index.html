@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rick and Morty Explorer</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Rick and Morty Explorer</h1>
+    </header>
+
+    <main>
+
+        <section class="buscador">
+
+            <input 
+                type="text" 
+                id="inputBusqueda"
+                placeholder="Buscar personaje">
+
+            <button id="btnBuscar">
+                Buscar
+            </button>
+
+        </section>
+
+        <section class="contenedor-personajes" id="contenedorPersonajes">
+
+        </section>
+
+        <section class="paginacion">
+
+            <button id="btnAnterior">
+                Anterior
+            </button>
+
+            <p id="numeroPagina">
+                Página 1
+            </p>
+
+            <button id="btnSiguiente">
+                Siguiente
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Proyecto realizado con la API de Rick and Morty
+        </p>
+    </footer>
+
+    <script src="./js/api.js"></script>
+    <script src="./js/ui.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>

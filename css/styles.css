@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #202329;
+    color: white;
+}
+
+header{
+    background-color: #3c3e44;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+main{
+    padding: 20px;
+}
+
+
+.buscador{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.buscador input{
+    padding: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.buscador button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00b5cc;
+    color: white;
+    cursor: pointer;
+}
+
+.contenedor-personajes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card{
+    background-color: #3c3e44;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img{
+    width: 100%;
+    display: block;
+}
+
+.card-info{
+    padding: 15px;
+}
+
+.card-info h2{
+    margin-bottom: 10px;
+}
+
+.card-info p{
+    margin-bottom: 8px;
+}
+
+.estado{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.circulo{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.alive{
+    background-color: green;
+}
+
+.dead{
+    background-color: red;
+}
+
+.unknown{
+    background-color: gray;
+}
+
+.paginacion{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.paginacion button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00b5cc;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.paginacion button:disabled{
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #3c3e44;
+    margin-top: 30px;
+}
+
+@media(max-width: 600px){
+
+    header h1{
+        font-size: 28px;
+    }
+
+    .paginacion{
+        flex-direction: column;
+    }
+
+}
